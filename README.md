@@ -1,1 +1,0 @@
-# stata-git-test1
